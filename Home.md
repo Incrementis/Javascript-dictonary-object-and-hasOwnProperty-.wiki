@@ -36,7 +36,7 @@ var dictonaryObject =
 dictonaryObject.anyKeyName(1);//Outputs 2
 
 //Another access
-dictonaryObject["anyKeyName"](1); //Outputs 2 
+dictonaryObject["anyKeyName"](1);//Outputs 2 
 
 //Push a string into the Array
 dictonaryObject.List.push("Hello World");
