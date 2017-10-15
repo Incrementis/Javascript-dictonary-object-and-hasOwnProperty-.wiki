@@ -1,5 +1,7 @@
 # Welcome to the Javascript-dictonary-object-and-hasOwnProperty- wiki!
 
+## Dictonary Object
+
 The main chracteristics of dictonary object, it seems, are the key and value property. Even though Javascript 
 **doesn`t** have a _**dictonary**_ type, it offers an _**object**_ type which has the same ability:
 
@@ -17,5 +19,8 @@ dictonaryObject.anyKeyName;
 //Another way for a value access
 dictonaryObject['anotherKey']
 ```
+
+## hasOwnProperty
+
 
 STILL IN WORK!
