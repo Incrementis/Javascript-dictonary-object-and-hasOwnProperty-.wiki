@@ -28,7 +28,8 @@ var dictonaryObject =
     anyKeyName: function(a)
     {
         return (a + a);
-    }
+    },
+    List:[]
 }
 
 //Access
@@ -36,6 +37,16 @@ dictonaryObject.anyKeyName(1);//Outputs 2
 
 //Another access
 dictonaryObject["anyKeyName"](1); //Outputs 2 
+
+//Push a string into the Array
+dictonaryObject.List.push("Hello World");
+//Outputs "Hello World"
+dictonaryObject.List[0]
+
+//or
+dictonaryObject['List'].push("Second Hello"); 
+//Outputs "Second Hello"
+dictonaryObject.List[1]
 ```
 
 ## hasOwnProperty
@@ -76,7 +87,7 @@ The user interaction part should look like the content as seen below by starting
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-/blob/master/wiki_images/Figure1.jpg)
 
-* 🅱️ utton "_ACTIVATE_" activates the properties of the object and the corresponding inputs
+* 🅱️ utton "_ACTIVATE_" activates the properties of the object, the corresponding inputs and the "_PROPERTIES_" button
 
 * 🅱️ utton "_DESTROY_" destroys the ability to check the properties of the object by overwriting _**hasOwnProperty**_
 
