@@ -48,7 +48,7 @@ var dictonaryObject =
     {
         return (a + a);
     }
-}
+};
 
 //Outputs true
 dictonaryObject.hasOwnProperty('anyKeyName');
@@ -57,9 +57,18 @@ dictonaryObject.hasOwnProperty('anyKeyName');
 dictonaryObject.hasOwnProperty('World');
 ```
 
-Javascript also allows to overwrite or delete the objects _**hasOwnProperty**_ method:
+Javascript also allows to overwrite the objects _**hasOwnProperty**_ method:
 ```javascript
+var dictonaryObject =
+{
+    anyKeyName: 1
+};
 
+//Overwriting
+dictonaryObject.hasOwnProperty = "something else";
+
+//TypeError: dictonaryObject.hasOwnProperty is not a function
+dictonaryObject.hasOwnProperty('anyKeyName');
 ```
 
 
