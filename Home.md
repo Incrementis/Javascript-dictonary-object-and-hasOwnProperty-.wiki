@@ -77,8 +77,12 @@ The user interaction part should look like the content as seen below by starting
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-dictonary-object-and-hasOwnProperty-/blob/master/wiki_images/Figure1.jpg)
 
 * 🅱️ utton "_ACTIVATE_" activates the properties of the object and the corresponding inputs
+
 * 🅱️ utton "_DESTROY_" destroys the ability to check the properties of the object by overwriting _**hasOwnProperty**_
+
 * 🅱️ utton "_REPAIR_" restores the ability of _**hasOwnProperty**_
+
 * 🅱️ utton "_PROPERTIES_" checks the existence of the objects properties
+
 
 The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
