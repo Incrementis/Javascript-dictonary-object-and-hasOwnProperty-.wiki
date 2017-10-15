@@ -10,14 +10,32 @@ The main chracteristics of dictonary object, it seems, are the key and value pro
 var dictonaryObject =
 {
     anyKeyName: "anyValue", //type "string"
-    anotherKey: 42          //type "number"
+    "anotherKey": 42        //type "number" (Key name can be string if wanted)
 }
 
 //Getting access to the objects value
 dictonaryObject.anyKeyName;
 
 //Another way for a value access
-dictonaryObject['anotherKey']
+dictonaryObject["anotherKey"];
+```
+
+Also the object could contain functions and/or arrays as values. An example could look like as follows:
+
+```javascript
+var dictonaryObject =
+{
+    anyKeyName: function(a)
+    {
+        return (a + a);
+    }
+}
+
+//Access
+dictonaryObject.anyKeyName(1);//Outputs 2
+
+//Another access
+dictonaryObject["anyKeyName"](1); //Outputs 2 
 ```
 
 ## hasOwnProperty
