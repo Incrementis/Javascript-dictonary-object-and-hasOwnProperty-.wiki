@@ -39,7 +39,7 @@ dictonaryObject["anyKeyName"](1); //Outputs 2
 ```
 
 ## hasOwnProperty
-Javascripts _**hasOwnProperty**_ method allows to verify the existence of an objects property as the following example shows:
+Javascripts [_**hasOwnProperty**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty) method allows to verify the existence of an objects property as the following example shows:
 
 ```javascript
 var dictonaryObject =
@@ -70,6 +70,8 @@ dictonaryObject.hasOwnProperty = "something else";
 //TypeError: dictonaryObject.hasOwnProperty is not a function
 dictonaryObject.hasOwnProperty('anyKeyName');
 ```
+
+## Content
 
 
 STILL IN WORK!
