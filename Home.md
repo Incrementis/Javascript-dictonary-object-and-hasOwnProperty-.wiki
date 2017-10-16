@@ -2,7 +2,7 @@
 
 ## Dictonary Object
 
-The main chracteristics of dictonary object, it seems, are the key and value property. Even though Javascript 
+The main chracteristics of dictonary object, it seems, are the key and value properties. Even though Javascript 
 **doesn`t** have a _**dictonary**_ type, it offers an _**object**_ type which has the same ability:
 
 ```javascript
