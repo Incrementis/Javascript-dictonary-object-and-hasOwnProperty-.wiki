@@ -1,5 +1,9 @@
 # Welcome to the Javascript-dictonary-object-and-hasOwnProperty- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 ## Dictonary Object
 
 The main chracteristics of dictonary object, it seems, are the key and value properties. Even though Javascript 
